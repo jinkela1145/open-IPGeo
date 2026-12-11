@@ -1,0 +1,366 @@
+{
+  "name": "OpenIPGeo",
+  "version": "2026.12.11",
+  "build_epoch": 1797003425,
+  "built_at": "2026-12-11T18:14:04Z",
+  "builder_version": "3",
+  "fingerprint": "bdc94a7b04e2a7781437c3a723ad72d53c3f703b299a1d12e4c610719b3203d3",
+  "sources": {
+    "apnic_delegated": {
+      "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",
+      "etag": "\"6b1c1376-8e7eca\"",
+      "last_modified": "Fri, 11 Dec 2026 15:15:02 GMT",
+      "sha256": "0c6a5d4b51645427e7b7f5e2e11896d993e854f23f05c8e8096b537161ac479c",
+      "size": 9338570,
+      "fetched_at": "2026-12-11T18:10:46Z"
+    },
+    "aws": {
+      "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
+      "version": "2026-12-11-15-37-05",
+      "etag": "\"5520aafd4fee003be93757fca1a97ee1\"",
+      "last_modified": "Fri, 11 Dec 2026 17:27:12 GMT",
+      "sha256": "79a2d7d4e508b2451f9097fca8974982cbed25f3bb4b07dd1e6a2b078e5bfb20",
+      "size": 2775006,
+      "fetched_at": "2026-12-11T18:10:42Z"
+    },
+    "azure": {
+      "url": "https://download.microsoft.com/download/7/1/d/71d86715-5596-4529-9b13-da13a5de5b63/ServiceTags_Public_20261207.json",
+      "version": "430",
+      "etag": "\"0x6E61BF176DBBD0F93B9E973E2BEDE592F787FBEC976B850C6AE23ABCA08154B6\"",
+      "last_modified": "Tue, 08 Dec 2026 18:26:42 GMT",
+      "sha256": "5441cba8d2c6f5b6cfb8f41e76e0190c09d9dba39c89a8daf0ea9d6cb160cfe1",
+      "size": 4628443,
+      "fetched_at": "2026-12-11T18:10:42Z"
+    },
+    "azure_page": {
+      "url": "https://www.microsoft.com/en-us/download/details.aspx?id=56519",
+      "sha256": "d910a5ac92df7b04161e401420a473750c3104dd0a2f6c30b711bd79e776d150",
+      "size": 128258,
+      "fetched_at": "2026-12-11T18:10:42Z"
+    },
+    "cloudflare_v4": {
+      "url": "https://www.cloudflare.com/ips-v4/",
+      "last_modified": "Fri, 11 Dec 2026 04:15:00 GMT",
+      "sha256": "f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b",
+      "size": 230,
+      "fetched_at": "2026-12-11T18:10:41Z"
+    },
+    "cloudflare_v6": {
+      "url": "https://www.cloudflare.com/ips-v6/",
+      "last_modified": "Thu, 10 Dec 2026 20:04:21 GMT",
+      "sha256": "9e9d39e3e83bad00c4decafd53c63fa62029f3d95db68de937d2be28234ca0a9",
+      "size": 104,
+      "fetched_at": "2026-12-11T18:10:41Z"
+    },
+    "dbip_city": {
+      "url": "https://download.db-ip.com/free/dbip-city-lite-2026-12.mmdb.gz",
+      "version": "2026-12",
+      "etag": "\"6b0e6da8-38bb916\"",
+      "last_modified": "Tue, 01 Dec 2026 06:48:08 GMT",
+      "sha256": "9d04994aff5295a26485012de9ef78510b62d2855f23b770f6934235afc12ae4",
+      "size": 59488534,
+      "fetched_at": "2026-12-11T18:10:41Z"
+    },
+    "fastly": {
+      "url": "https://api.fastly.com/public-ip-list",
+      "sha256": "b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6",
+      "size": 451,
+      "fetched_at": "2026-12-11T18:10:41Z"
+    },
+    "gcp": {
+      "url": "https://www.gstatic.com/ipranges/cloud.json",
+      "version": "2026-12-11T06:14:16.477818",
+      "last_modified": "Fri, 11 Dec 2026 14:18:00 GMT",
+      "sha256": "f7aa212dc3d8cbc3089e590cd3e4bf98bbf061f1dd11fdd6b65802cd96863553",
+      "size": 118975,
+      "fetched_at": "2026-12-11T18:10:42Z"
+    },
+    "iptoasn": {
+      "url": "https://iptoasn.com/data/ip2asn-combined.tsv.gz",
+      "etag": "\"6ae708aa-a72abe\"",
+      "last_modified": "Sun, 01 Nov 2026 09:38:50 GMT",
+      "sha256": "1634a0e449f3ee11088bba85493447a51007b44dff3ac18328f1f2d9127c0a9e",
+      "size": 10955454,
+      "fetched_at": "2026-12-11T18:10:41Z"
+    },
+    "oracle": {
+      "url": "https://docs.oracle.com/iaas/tools/public_ip_ranges.json",
+      "version": "2026-11-26T11:11:43.865595",
+      "etag": "\"6b08ec1a-39ee3\"",
+      "last_modified": "Fri, 27 Nov 2026 02:34:02 GMT",
+      "sha256": "bdc10ca34197a36a44b3176b3c2542f86662fd5a0e55de021a91df00ba38001c",
+      "size": 237283,
+      "fetched_at": "2026-12-11T18:10:42Z"
+    },
+    "ripe_inet6num": {
+      "url": "https://ftp.ripe.net/ripe/dbase/split/ripe.db.inet6num.gz",
+      "etag": "\"6b1b33e6-2b01244\"",
+      "last_modified": "Thu, 10 Dec 2026 23:21:10 GMT",
+      "sha256": "dfe27c15f1830e7149243b24d8673a01be8bf4fcd24362e9efedef16e14f6abe",
+      "size": 45093444,
+      "fetched_at": "2026-12-11T18:11:01Z"
+    },
+    "ripe_inetnum": {
+      "url": "https://ftp.ripe.net/ripe/dbase/split/ripe.db.inetnum.gz",
+      "etag": "\"6b1b33e6-d5a4d62\"",
+      "last_modified": "Thu, 10 Dec 2026 23:21:10 GMT",
+      "sha256": "4c5e77428023c3c91985547fcb6cac2995b199fa82fc2b08ff24ac226e3b17db",
+      "size": 224021858,
+      "fetched_at": "2026-12-11T18:10:57Z"
+    }
+  },
+  "layers": {
+    "anycast_asns": 3,
+    "asn_ranges": 500337,
+    "cn_asn_province": 314,
+    "cn_cities": 0,
+    "cn_provinces": 31,
+    "dbip_networks": 14025901,
+    "dbip_records": 565431,
+    "flags_aws": 17942,
+    "flags_azure": 21248,
+    "flags_cloudflare_v4": 15,
+    "flags_cloudflare_v6": 7,
+    "flags_curated": 9,
+    "flags_fastly": 24,
+    "flags_gcp": 1163,
+    "flags_oracle": 1121,
+    "overrides": 0,
+    "ripe_geofeed_entries_ru": 9333,
+    "ripe_geofeeds_read": 373,
+    "ripe_objects": 5744611,
+    "ripe_objects_ru": 194409,
+    "ripe_whois_hints_ru": 46686,
+    "ru_asn_region": 159,
+    "ru_regions": 83
+  },
+  "outputs": {
+    "full": {
+      "file": "OpenIPGeo-City.mmdb",
+      "database_type": "OpenIPGeo-City",
+      "size": 176621594,
+      "sha256": "2d28d6d83d19da15883aed8a041bdf364d46f3d67a19b488532d06df3876c5e0",
+      "record_size": 32,
+      "ranges": 7655342
+    },
+    "lite": {
+      "file": "OpenIPGeo-City-Lite.mmdb",
+      "database_type": "OpenIPGeo-City-Lite",
+      "size": 29025657,
+      "sha256": "81eb0ea5810957fb026fe2d8caac166395ffc4c571a9aa9a7830c932a19b93b6",
+      "record_size": 24,
+      "ranges": 3303003
+    },
+    "lite_gz": {
+      "file": "OpenIPGeo-City-Lite.mmdb.gz",
+      "database_type": "OpenIPGeo-City-Lite",
+      "size": 16098576,
+      "sha256": "c9229b601694a06c3c092b2248afa2f94ffe477c344862b325efaa8faac741e1",
+      "record_size": 24,
+      "ranges": 3303003,
+      "compression": "gzip"
+    }
+  },
+  "stats": {
+    "ipv4": {
+      "unit": "addresses",
+      "ranges": 3684104,
+      "total": 3702258680,
+      "by_source": {
+        "bgp-asn": 3764735,
+        "dbip": 3697643988,
+        "geofeed": 15811,
+        "whois": 834146
+      },
+      "anycast": 1959936,
+      "cdn": 14736729,
+      "cloud": {
+        "aws": 101982153,
+        "azure": 65496009,
+        "gcp": 19402880,
+        "oracle": 4589578
+      },
+      "with_asn": 3133671387,
+      "asn_region_layer": {
+        "CN": {
+          "agree": 49711917,
+          "conflict": 989423,
+          "corrected": 3611044,
+          "filled": 256
+        },
+        "RU": {
+          "agree": 3354762,
+          "conflict": 714779,
+          "corrected": 153435,
+          "filled": 0
+        }
+      },
+      "geofeed_region_layer": {
+        "RU": {
+          "agree": 3399733,
+          "conflict": 604418,
+          "corrected": 15811,
+          "filled": 0
+        }
+      },
+      "whois_region_layer": {
+        "RU": {
+          "agree": 7252878,
+          "conflict": 1464350,
+          "corrected": 834146,
+          "filled": 0
+        }
+      }
+    },
+    "ipv6": {
+      "unit": "/48",
+      "ranges": 3971238,
+      "total": 35180043501568,
+      "by_source": {
+        "bgp-asn": 16309666,
+        "dbip": 35180026258079.92,
+        "geofeed": 4454,
+        "whois": 929368.079
+      },
+      "anycast": 921410,
+      "cdn": 19330450.258,
+      "cloud": {
+        "aws": 1465908.716,
+        "azure": 8769.979,
+        "gcp": 1493
+      },
+      "with_asn": 11385347579.004,
+      "asn_region_layer": {
+        "CN": {
+          "agree": 28629848,
+          "conflict": 11,
+          "corrected": 15784616,
+          "filled": 3
+        },
+        "RU": {
+          "agree": 2734379,
+          "conflict": 1441776,
+          "corrected": 525047,
+          "filled": 0
+        }
+      },
+      "geofeed_region_layer": {
+        "RU": {
+          "agree": 12445459,
+          "conflict": 1118382,
+          "corrected": 4454,
+          "filled": 0
+        }
+      },
+      "whois_region_layer": {
+        "RU": {
+          "agree": 3835125.082,
+          "conflict": 70737.832,
+          "corrected": 929368.079,
+          "filled": 0
+        }
+      }
+    },
+    "cn_coverage_ipv4": {
+      "unit": "addresses",
+      "delegated": 342940928,
+      "percent": {
+        "cn_asn_agree": 14.494,
+        "cn_asn_conflict": 0.289,
+        "cn_asn_corrected": 1.053,
+        "cn_asn_filled": 0,
+        "cn_city": 98.284,
+        "cn_country_only": 0,
+        "cn_source_bgp_asn": 1.053,
+        "cn_source_dbip": 98.284,
+        "cn_source_override": 0,
+        "cn_subdivision_only": 1.053,
+        "country_cn": 99.337,
+        "in_database": 100
+      },
+      "top_countries_percent": {
+        "CN": 99.337,
+        "DE": 0.112,
+        "HK": 0.135,
+        "SG": 0.103,
+        "US": 0.101
+      }
+    },
+    "cn_coverage_ipv6": {
+      "unit": "/48",
+      "delegated": 4491903049,
+      "percent": {
+        "cn_asn_agree": 0.637,
+        "cn_asn_conflict": 0,
+        "cn_asn_corrected": 0.351,
+        "cn_asn_filled": 0,
+        "cn_city": 99.619,
+        "cn_country_only": 0,
+        "cn_source_bgp_asn": 0.351,
+        "cn_source_dbip": 99.619,
+        "cn_source_override": 0,
+        "cn_subdivision_only": 0.351,
+        "country_cn": 99.97,
+        "in_database": 100
+      },
+      "top_countries_percent": {
+        "AU": 0.003,
+        "CN": 99.97,
+        "HK": 0.022,
+        "JP": 0.001,
+        "US": 0.002
+      }
+    },
+    "lite_aggregation": {
+      "ipv4": {
+        "prefix_len": 24,
+        "runs_before": 2716960,
+        "runs_after": 2648906,
+        "merged_blocks": 230806,
+        "kept_blocks": 12619,
+        "moved_percent": 0.308
+      },
+      "ipv6": {
+        "prefix_len": 40,
+        "runs_before": 2895690,
+        "runs_after": 654097,
+        "merged_blocks": 217037,
+        "kept_blocks": 16517,
+        "moved_percent": 0
+      }
+    }
+  },
+  "lite_max_size_mb": 20,
+  "ripe": {
+    "stats": {
+      "objects": 5744611,
+      "country_objects": {
+        "RU": 194409
+      },
+      "whois_hints": {
+        "RU": 46686
+      },
+      "geofeed_urls": 454,
+      "geofeeds_read": 373,
+      "geofeed_unreadable": 0,
+      "geofeed_entries": 43164,
+      "geofeed_accepted": {
+        "RU": 9333
+      },
+      "geofeed_country_only": 89,
+      "geofeed_other_country": 1602,
+      "geofeed_no_country": 6,
+      "geofeed_outside_object": 32134,
+      "geofeed_bad_lines": 5211
+    },
+    "geofeeds": {
+      "referenced": 454,
+      "downloaded": 100,
+      "not_modified": 249,
+      "reused": 24,
+      "failed": 81,
+      "sha256": "a7e0f68a7000905c133a599bcfc34d7779faa3dc567dd3be6b06145d0162f82f"
+    }
+  },
+  "benchmark": null
+}

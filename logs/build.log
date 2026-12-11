@@ -1,0 +1,32 @@
+18:14:25 egeo: RIPE layer: 5744611 objects (map[RU:194409] covered), whois hints map[RU:46686], geofeeds 454 referenced / 373 read, entries 43164: accepted map[RU:9333], country only 89, other country 1602, outside the object 32134, bad lines 5211
+18:14:26 egeo: building OpenIPGeo-City.mmdb
+18:15:25 egeo: building OpenIPGeo-City-Lite.mmdb
+18:15:42 egeo: full: OpenIPGeo-City.mmdb 176.6 MB, 7655342 ranges
+18:15:42 egeo: lite: OpenIPGeo-City-Lite.mmdb 29.0 MB, 3303003 ranges
+18:15:42 egeo: lite_gz: OpenIPGeo-City-Lite.mmdb.gz 16.1 MB, 3303003 ranges
+18:15:42 egeo: lite ipv4: /24 blocks, 2716960 -> 2648906 ranges, 230806 blocks merged, 12619 split blocks kept, 0.31% of addresses moved
+18:15:42 egeo: lite ipv6: /40 blocks, 2895690 -> 654097 ranges, 217037 blocks merged, 16517 split blocks kept, 0.00% of addresses moved
+18:15:42 egeo: build done in 1m38s
+	Command being timed: "go run ./cmd/egeo build -version 2026.12.11"
+	User time (seconds): 126.17
+	System time (seconds): 5.26
+	Percent of CPU this job got: 133%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7233608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 2191046
+	Voluntary context switches: 41102
+	Involuntary context switches: 7775
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 679752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
