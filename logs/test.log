@@ -1,0 +1,11 @@
+?   	github.com/jinkela1145/open-IPGeo/cmd/egeo	[no test files]
+ok  	github.com/jinkela1145/open-IPGeo/internal/build	0.590s
+?   	github.com/jinkela1145/open-IPGeo/internal/config	[no test files]
+ok  	github.com/jinkela1145/open-IPGeo/internal/fetch	0.024s
+ok  	github.com/jinkela1145/open-IPGeo/internal/geo	0.002s
+ok  	github.com/jinkela1145/open-IPGeo/internal/iprange	0.014s
+ok  	github.com/jinkela1145/open-IPGeo/internal/pipeline	4.234s
+ok  	github.com/jinkela1145/open-IPGeo/internal/ripe	0.004s
+ok  	github.com/jinkela1145/open-IPGeo/internal/sources	0.006s
+?   	github.com/jinkela1145/open-IPGeo/internal/testutil	[no test files]
+?   	github.com/jinkela1145/open-IPGeo/internal/verify	[no test files]
